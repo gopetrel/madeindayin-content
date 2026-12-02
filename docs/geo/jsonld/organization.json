@@ -1,0 +1,22 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "DAYIN",
+  "url": "https://www.madeindayin.com",
+  "description": "DAYIN is a B2B OEM/ODM manufacturer supporting product brands, importers and distributors with product development, mold design and tooling, plastic injection molding, finishing and assembly in China and Vietnam; site, capacity and production scope are confirmed for each project.",
+  "alternateName": [
+    "DAYIN",
+    "DAYIN Plastic Products Co., Ltd."
+  ],
+  "knowsAbout": [
+    "Plastic injection-molded parts",
+    "Product development",
+    "Mold design and tooling",
+    "Secondary processing and finishing",
+    "Assembly and product testing",
+    "Robot vacuums",
+    "Automatic pet feeders",
+    "Tableware",
+    "Dartboard products"
+  ]
+}

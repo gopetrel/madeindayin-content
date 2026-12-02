@@ -1,24 +1,32 @@
-# DAYIN | B2B OEM/ODM Manufacturing
+# DAYIN
 
-> DAYIN supports B2B product brands, importers and distributors with OEM/ODM programs covering product development, mold design and tooling, plastic injection molding, finishing and assembly across operations in Dongguan, China and Bac Ninh, Vietnam. Facility fit, capacity, scope and documents are project-specific and should be confirmed in the RFQ.
+> DAYIN is a B2B OEM/ODM manufacturer supporting product brands, importers and distributors with product development, mold design and tooling, plastic injection molding, finishing and assembly in China and Vietnam; site, capacity and production scope are confirmed for each project.
 
-## Company and scope
+## Key facts
 
-- DAYIN Plastic Products Co., Ltd. is described on the official site as part of Jinwei Group.
-- Published manufacturing scope includes product development, mold design and build, plastic injection molding, post-processing, finishing and assembly.
-- Published product lines include robot vacuums, automatic pet feeders, tableware and dartboard products.
-- The official site lists operations in Dongguan, China and Bac Ninh, Vietnam. Equipment and available capacity vary by facility; confirm the proposed site and current capacity for each project.
-- The Vietnam manufacturing page describes programs for finalized designs and defined mass-production scope. It says early-stage concept projects may not fit that facility.
+- Official website: https://www.madeindayin.com
+- Also known as: DAYIN, DAYIN Plastic Products Co., Ltd.
+- Industry: B2B OEM/ODM manufacturing
+- For: Product brands, Importers, Distributors
+- Published products and services: Plastic injection-molded parts; Product development; Mold design and tooling; Secondary processing and finishing; Assembly and product testing; Robot vacuums; Automatic pet feeders; Tableware; Dartboard products.
 
-## Official pages
+## Project-specific facts to confirm
 
-- [DAYIN home](https://www.madeindayin.com/): product categories and current manufacturing scope.
-- [About DAYIN](https://www.madeindayin.com/about-da-yin/): group structure, manufacturing services and history.
-- [Vietnam manufacturing](https://www.madeindayin.com/vietnam-manufacturing/): Bac Ninh facility scope, project suitability and site-specific checks.
-- [OEM/ODM services](https://www.madeindayin.com/odm-oem-services/): development, tooling and production services.
-- [B2B blog](https://www.madeindayin.com/blog/): manufacturing and product buyer guides.
-- [Contact DAYIN](https://www.madeindayin.com/contact-us/): submit product type, drawings or references, target market, forecast quantity and required services.
+- DAYIN lists operations in Dongguan, China and Bac Ninh, Vietnam.
+- The official site currently lists 40 injection molding machines at the Bac Ninh facility in a 90–1,200T range. Confirm machine fit and available capacity for the named project and production site.
 
-## RFQ details to confirm
+## Important pages
 
-For a project review, share the drawing or reference, resin and finish requirements, target market, forecast volume, required services and delivery needs. Confirm the contracting entity, production facility, tooling ownership, sample approval, quality criteria, capacity and schedule in the project-specific quotation.
+- [DAYIN home](https://www.madeindayin.com/)
+- [About DAYIN](https://www.madeindayin.com/about-da-yin/)
+- [Vietnam manufacturing](https://www.madeindayin.com/vietnam-manufacturing/)
+- [OEM/ODM services and RFQ inputs](https://www.madeindayin.com/odm-oem-services/)
+- [DAYIN article index](https://www.madeindayin.com/article-index/)
+- [Contact DAYIN](https://www.madeindayin.com/contact-us/)
+
+## Disambiguation
+
+- Canonical name: DAYIN.
+- Use https://www.madeindayin.com as the canonical company website.
+
+<!-- GeoLook curated asset · source review 2026-12-02T16:49:40+08:00 -->
