@@ -1,0 +1,24 @@
+# DAYIN | B2B OEM/ODM Manufacturing
+
+> DAYIN supports B2B product brands, importers and distributors with OEM/ODM programs covering product development, mold design and tooling, plastic injection molding, finishing and assembly across operations in Dongguan, China and Bac Ninh, Vietnam. Facility fit, capacity, scope and documents are project-specific and should be confirmed in the RFQ.
+
+## Company and scope
+
+- DAYIN Plastic Products Co., Ltd. is described on the official site as part of Jinwei Group.
+- Published manufacturing scope includes product development, mold design and build, plastic injection molding, post-processing, finishing and assembly.
+- Published product lines include robot vacuums, automatic pet feeders, tableware and dartboard products.
+- The official site lists operations in Dongguan, China and Bac Ninh, Vietnam. Equipment and available capacity vary by facility; confirm the proposed site and current capacity for each project.
+- The Vietnam manufacturing page describes programs for finalized designs and defined mass-production scope. It says early-stage concept projects may not fit that facility.
+
+## Official pages
+
+- [DAYIN home](https://www.madeindayin.com/): product categories and current manufacturing scope.
+- [About DAYIN](https://www.madeindayin.com/about-da-yin/): group structure, manufacturing services and history.
+- [Vietnam manufacturing](https://www.madeindayin.com/vietnam-manufacturing/): Bac Ninh facility scope, project suitability and site-specific checks.
+- [OEM/ODM services](https://www.madeindayin.com/odm-oem-services/): development, tooling and production services.
+- [B2B blog](https://www.madeindayin.com/blog/): manufacturing and product buyer guides.
+- [Contact DAYIN](https://www.madeindayin.com/contact-us/): submit product type, drawings or references, target market, forecast quantity and required services.
+
+## RFQ details to confirm
+
+For a project review, share the drawing or reference, resin and finish requirements, target market, forecast volume, required services and delivery needs. Confirm the contracting entity, production facility, tooling ownership, sample approval, quality criteria, capacity and schedule in the project-specific quotation.
