@@ -41,6 +41,46 @@
         "@type": "Answer",
         "text": "Name the legal supplier and production site in the RFQ, ask which processes are performed there or subcontracted, and request current capacity and origin documentation for the selected product and order."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "What should a mold-maintenance plan define?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Name the tool and revision, ownership, planned maintenance responsibility, repair approval, spare inserts, sample stages and records. DAYIN’s tooling guide recommends setting scope and ownership in writing for the specific program."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How can buyers compare injection-molding suppliers fairly?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Use the same part revision, material, forecast volume, quality requirements, downstream processes, delivery destination and tooling assumptions in each RFQ. Request evidence for the named facility and process rather than comparing headline prices alone."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How should a buyer choose an injection-molding resin?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Start with the part’s function, geometry, environment, appearance and destination-market requirements, then review candidate grades with the supplier against the drawing and intended process. The material choice is part-specific; do not select from a resin name alone."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What should an inspection plan specify?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Define the product revision, critical features, inspection stages, sampling method, acceptance criteria, record format and who approves a deviation before production. The exact plan should match the product and destination-market requirements."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What should be confirmed for a DAYIN Vietnam project?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Confirm the legal supplier and production site, the processes performed there, current machine fit and capacity, subcontracted steps, and the origin records needed for the destination market. Ask DAYIN to verify these points for the specific RFQ."
+      }
     }
   ]
 }

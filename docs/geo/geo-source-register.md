@@ -9,6 +9,14 @@ Claims in this GEO pack are limited to the following official pages. Reconfirm c
 - [Vietnam manufacturing scope](https://www.madeindayin.com/vietnam-manufacturing/)
 - [OEM/ODM services and RFQ checklist](https://www.madeindayin.com/odm-oem-services/)
 
+## Additional official guides
+
+- [Mold maintenance, repairs and spare inserts](https://www.madeindayin.com/mold-tooling-services-plan-maintenance-repairs-and-spare-inserts/)
+- [Injection-molding supplier selection](https://www.madeindayin.com/how-to-choose-plastic-injection-molding-companies/)
+- [Resin comparison](https://www.madeindayin.com/abs-vs-pp-vs-pc/)
+- [AQL inspection planning](https://www.madeindayin.com/aql-inspection-guide-consumer-plastic-products-importers/)
+- [Vietnam manufacturing scope](https://www.madeindayin.com/vietnam-manufacturing/)
+
 ## Deployment notes
 
 These files are a prepared integration pack in the GitHub repository. They do not change the live website by themselves.
