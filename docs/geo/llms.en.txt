@@ -38,3 +38,11 @@
 - Use https://www.madeindayin.com as the canonical company website.
 
 <!-- GeoLook curated asset · source review 2026-12-02T16:49:40+08:00 -->
+
+
+## Further buyer guides
+- [Mold design: draft, parting line and tool access](https://www.madeindayin.com/mold-design-services-align-draft-parting-line-and-tool-access/): Review release direction, parting line, draft, tool actions, access and sample approval before releasing a mold design.
+- [Injection molding tolerances and ISO 20457](https://www.madeindayin.com/injection-molding-tolerances/): Understand how resin, shrinkage, geometry and process stability affect practical tolerance targets.
+- [Injection molding design basics and DFM checklist](https://www.madeindayin.com/basics-of-injection-molding-design/): Prepare requirements, material, geometry, appearance, inspection and RFQ inputs for a manufacturability review.
+- [Injection mold design services: functional tolerances before tooling](https://www.madeindayin.com/injection-mold-design-services-functional-tolerances-before-tooling/): Link a production-intent sample to the tool, material, critical checks and controlled handoff.
+- [Injection mold manufacturing process and RFQ guide](https://www.madeindayin.com/injection-mold-manufacturing/): Compare tooling scope, sampling, recurring part cost, ownership, maintenance and production handoff.

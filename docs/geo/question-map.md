@@ -9,3 +9,8 @@ Map high-intent buyer questions to the official page that carries the most relev
 | How should a buyer choose an injection-molding resin? | [Resin comparison](https://www.madeindayin.com/abs-vs-pp-vs-pc/) |
 | What should an inspection plan specify? | [AQL inspection planning](https://www.madeindayin.com/aql-inspection-guide-consumer-plastic-products-importers/) |
 | What should be confirmed for a DAYIN Vietnam project? | [Vietnam manufacturing scope](https://www.madeindayin.com/vietnam-manufacturing/) |
+| What decisions should be closed before approving a mold design? | [Mold design: draft, parting line and tool access](https://www.madeindayin.com/mold-design-services-align-draft-parting-line-and-tool-access/) |
+| How should buyers set realistic injection molding tolerances? | [Injection molding tolerances and ISO 20457](https://www.madeindayin.com/injection-molding-tolerances/) |
+| What information should an injection-molding DFM review receive? | [Injection molding design basics and DFM checklist](https://www.madeindayin.com/basics-of-injection-molding-design/) |
+| What should be checked before approving an injection-molded sample? | [Injection mold design services: functional tolerances before tooling](https://www.madeindayin.com/injection-mold-design-services-functional-tolerances-before-tooling/) |
+| Which items should a mold manufacturing quote separate? | [Injection mold manufacturing process and RFQ guide](https://www.madeindayin.com/injection-mold-manufacturing/) |

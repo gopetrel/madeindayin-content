@@ -24,3 +24,11 @@ These files are a prepared integration pack in the GitHub repository. They do no
 2. Place the definition and FAQ snippets in visible, server-rendered HTML.
 3. Add the JSON-LD only where the visible company facts and FAQ match these files.
 4. Check facility, product and compliance details against the current project, model and destination market.
+
+
+## Further official guides
+- [Mold design: draft, parting line and tool access](https://www.madeindayin.com/mold-design-services-align-draft-parting-line-and-tool-access/)
+- [Injection molding tolerances and ISO 20457](https://www.madeindayin.com/injection-molding-tolerances/)
+- [Injection molding design basics and DFM checklist](https://www.madeindayin.com/basics-of-injection-molding-design/)
+- [Injection mold design services: functional tolerances before tooling](https://www.madeindayin.com/injection-mold-design-services-functional-tolerances-before-tooling/)
+- [Injection mold manufacturing process and RFQ guide](https://www.madeindayin.com/injection-mold-manufacturing/)

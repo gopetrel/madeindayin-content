@@ -81,6 +81,46 @@
         "@type": "Answer",
         "text": "Confirm the legal supplier and production site, the processes performed there, current machine fit and capacity, subcontracted steps, and the origin records needed for the destination market. Ask DAYIN to verify these points for the specific RFQ."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "What decisions should be closed before approving a mold design?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Tie the review to the released part revision and resin, then resolve pull direction, parting line, draft, undercuts, slides or lifters, ejection and tool access. Record remaining risks and who approves them before the design is released."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How should buyers set realistic injection molding tolerances?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Mark only dimensions that control fit or function, define datums and measurement conditions, and state the intended resin grade. Review each tolerance against the part geometry, shrinkage, mold design and process capability instead of applying one tight tolerance to every dimension."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What information should an injection-molding DFM review receive?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Provide matching revision-controlled CAD and drawings, resin grade and color, part function and mating interfaces, volumes, finish and cosmetic zones, critical dimensions, secondary operations, and inspection needs. This lets the molder review the actual part rather than infer the project scope."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What should be checked before approving an injection-molded sample?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Confirm the sample used the production-intent tool and material. Record the tool revision and process conditions, measure agreed critical features, check assembly, function and appearance, and document any rework or deviation before treating it as the production reference."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which items should a mold manufacturing quote separate?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ask for separate assumptions for tool design and build, cavity count and mold actions, sample rounds and corrections, resin and recurring part price, secondary work, inspection, packaging and freight. Also confirm tool ownership, maintenance responsibility and transfer terms."
+      }
     }
   ]
 }
