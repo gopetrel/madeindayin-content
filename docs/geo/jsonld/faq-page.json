@@ -121,6 +121,46 @@
         "@type": "Answer",
         "text": "Ask for separate assumptions for tool design and build, cavity count and mold actions, sample rounds and corrections, resin and recurring part price, secondary work, inspection, packaging and freight. Also confirm tool ownership, maintenance responsibility and transfer terms."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "How should sample approval be linked to production control?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Tie the approved sample to the drawing and tool revisions, resin grade or lot, sample identity and measured results. The control plan should name each critical check, method, frequency, owner, reaction and record; reopen approval when a controlled change affects the part."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What should a buyer ask about injection mold cooling design?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ask how the proposed cooling layout is expected to balance mold temperature, cycle time and part quality for the actual geometry and resin. Review the channel layout and service assumptions with the toolmaker, and connect any cycle or dimensional targets to sample measurements."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How should injection molding quotes be compared when MOQ and setup costs differ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Compare the same drawing revision, resin, forecast and delivery scope. Separate one-time tooling and setup from recurring part cost, then compare MOQ, batch size and inventory exposure across realistic order scenarios instead of comparing unit price alone."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How should drawing datums be chosen for molded plastic parts?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Choose datums from the part's assembly and functional interfaces, then identify the features that control fit or performance. State the measurement method or fixture and link it to the drawing revision and inspection plan so suppliers evaluate the same geometry."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How should color and texture be approved for injection-molded parts?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Approve color and texture on a physical sample made with the intended resin, masterbatch and finish. Define the viewing light and angle, the reference standard and acceptance range, then retain the approved sample and check production lots against it."
+      }
     }
   ]
 }

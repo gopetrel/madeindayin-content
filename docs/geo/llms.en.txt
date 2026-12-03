@@ -46,3 +46,11 @@
 - [Injection molding design basics and DFM checklist](https://www.madeindayin.com/basics-of-injection-molding-design/): Prepare requirements, material, geometry, appearance, inspection and RFQ inputs for a manufacturability review.
 - [Injection mold design services: functional tolerances before tooling](https://www.madeindayin.com/injection-mold-design-services-functional-tolerances-before-tooling/): Link a production-intent sample to the tool, material, critical checks and controlled handoff.
 - [Injection mold manufacturing process and RFQ guide](https://www.madeindayin.com/injection-mold-manufacturing/): Compare tooling scope, sampling, recurring part cost, ownership, maintenance and production handoff.
+
+
+## Additional buyer guides
+- [Plastic parts sample approval, control plan and traceability](https://www.madeindayin.com/production-part-approval-link-sample-control-plan-and-traceability/): Connect a representative sample, drawing revision, control-plan checks and traceable production records.
+- [Injection mold cooling channel design](https://www.madeindayin.com/injection-mold-cooling-channel-design-balance-cycle-and-part-quality/): Review how cooling-channel layout affects cycle time, temperature balance and molded-part quality.
+- [Injection molding costs: MOQ, tooling setup and inventory](https://www.madeindayin.com/manufacturing-supplier-moq-compare-batch-setup-and-inventory-cost/): Compare setup, tooling, batch size and inventory assumptions using the same order forecast.
+- [Injection molded part drawing datums and inspection](https://www.madeindayin.com/industrial-plastic-part-drawing-define-datums-features-and-inspection/): Tie datum choices, functional features and inspection methods to how the part assembles.
+- [Injection color approval: masterbatch, texture and lighting](https://www.madeindayin.com/plastic-part-color-matching-approve-masterbatch-texture-and-light/): Approve molded-part color and texture under defined material, lighting and inspection conditions.

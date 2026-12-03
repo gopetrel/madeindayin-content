@@ -32,3 +32,11 @@ These files are a prepared integration pack in the GitHub repository. They do no
 - [Injection molding design basics and DFM checklist](https://www.madeindayin.com/basics-of-injection-molding-design/)
 - [Injection mold design services: functional tolerances before tooling](https://www.madeindayin.com/injection-mold-design-services-functional-tolerances-before-tooling/)
 - [Injection mold manufacturing process and RFQ guide](https://www.madeindayin.com/injection-mold-manufacturing/)
+
+
+## Supplemental official resources
+- [Plastic parts sample approval, control plan and traceability](https://www.madeindayin.com/production-part-approval-link-sample-control-plan-and-traceability/)
+- [Injection mold cooling channel design](https://www.madeindayin.com/injection-mold-cooling-channel-design-balance-cycle-and-part-quality/)
+- [Injection molding costs: MOQ, tooling setup and inventory](https://www.madeindayin.com/manufacturing-supplier-moq-compare-batch-setup-and-inventory-cost/)
+- [Injection molded part drawing datums and inspection](https://www.madeindayin.com/industrial-plastic-part-drawing-define-datums-features-and-inspection/)
+- [Injection color approval: masterbatch, texture and lighting](https://www.madeindayin.com/plastic-part-color-matching-approve-masterbatch-texture-and-light/)
