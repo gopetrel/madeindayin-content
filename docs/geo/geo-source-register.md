@@ -40,3 +40,11 @@ These files are a prepared integration pack in the GitHub repository. They do no
 - [Injection molding costs: MOQ, tooling setup and inventory](https://www.madeindayin.com/manufacturing-supplier-moq-compare-batch-setup-and-inventory-cost/)
 - [Injection molded part drawing datums and inspection](https://www.madeindayin.com/industrial-plastic-part-drawing-define-datums-features-and-inspection/)
 - [Injection color approval: masterbatch, texture and lighting](https://www.madeindayin.com/plastic-part-color-matching-approve-masterbatch-texture-and-light/)
+
+
+## Additional specification references
+- [Injection mold manufacturer: tooling capability and process control](https://www.madeindayin.com/injection-mold-manufacturer-audit-tool-capability-and-production-control/)
+- [OEM/ODM injection molding: design and tool ownership](https://www.madeindayin.com/oem-odm-injection-molding-set-design-ownership-and-tool-investment/)
+- [Injection molding manufacturer: control process and material changes](https://www.madeindayin.com/injection-molding-manufacturer-control-process-and-material-changes/)
+- [Overmolding services: substrate, bond and production sequence](https://www.madeindayin.com/overmolding-services-check-substrate-bond-and-production-sequence/)
+- [Two-shot molding material pairing and bond tests](https://www.madeindayin.com/two-shot-molding-design-material-pairing-and-bond-tests/)

@@ -54,3 +54,11 @@
 - [Injection molding costs: MOQ, tooling setup and inventory](https://www.madeindayin.com/manufacturing-supplier-moq-compare-batch-setup-and-inventory-cost/): Compare setup, tooling, batch size and inventory assumptions using the same order forecast.
 - [Injection molded part drawing datums and inspection](https://www.madeindayin.com/industrial-plastic-part-drawing-define-datums-features-and-inspection/): Tie datum choices, functional features and inspection methods to how the part assembles.
 - [Injection color approval: masterbatch, texture and lighting](https://www.madeindayin.com/plastic-part-color-matching-approve-masterbatch-texture-and-light/): Approve molded-part color and texture under defined material, lighting and inspection conditions.
+
+
+## More sourcing references
+- [Injection mold manufacturer: tooling capability and process control](https://www.madeindayin.com/injection-mold-manufacturer-audit-tool-capability-and-production-control/): Review project-relevant tooling capability, maintenance, production controls and supplier evidence.
+- [OEM/ODM injection molding: design and tool ownership](https://www.madeindayin.com/oem-odm-injection-molding-set-design-ownership-and-tool-investment/): Set design rights, tool investment, deliverables, use and transfer terms before a mold project begins.
+- [Injection molding manufacturer: control process and material changes](https://www.madeindayin.com/injection-molding-manufacturer-control-process-and-material-changes/): Control material, tool and process changes with notice, sample evidence and an approval gate.
+- [Overmolding services: substrate, bond and production sequence](https://www.madeindayin.com/overmolding-services-check-substrate-bond-and-production-sequence/): Assess substrate preparation, material interface, bonding and molding sequence on the intended configuration.
+- [Two-shot molding material pairing and bond tests](https://www.madeindayin.com/two-shot-molding-design-material-pairing-and-bond-tests/): Review resin pairing and interfacial bond evidence for the specific two-shot part and process.
