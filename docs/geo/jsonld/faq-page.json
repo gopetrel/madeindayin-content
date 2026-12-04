@@ -201,6 +201,46 @@
         "@type": "Answer",
         "text": "Confirm that both resins suit the design and process sequence, then review interface bonding, shrinkage, appearance and functional needs on a production-intent sample. Document the test method and acceptance criteria, and reopen approval if either resin or the process changes."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "What should a supplier record before correcting an injection-molded defect?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Record photos, defect location, cavity, lot, revision and timing; compare the approved process baseline, resin grade and handling, and tool, vent, gate and cooling condition. Choose one evidence-based trial at a time, recheck dimensions, appearance and required performance, then record the accepted process window. Settings depend on the actual resin, tool and part."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What should an incoming inspection plan cover for injection-molded parts?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Identify the part, revision, lot, cavity and sample status; define visual criteria under consistent conditions, critical dimensions and measurement methods, fit or function checks, and any required material or test documents. Agree sample coverage, acceptance limits and containment. Appearance, clarity or smell alone cannot establish resin identity or conformance."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What information belongs in an RFQ for a multi-cavity injection mold?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Provide drawings or CAD, resin, color and revision, demand by SKU, expected ramp, assembly interfaces and appearance criteria. Ask for cavity layout and identification, runner, gate, cooling and ejection plans, proposed press fit, cavity-level trial samples, inspection and maintenance plans, and comparable cost assumptions. More cavities alone do not guarantee lower total cost or saleable output."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "When should a buyer compare 3D printing with injection molding for a plastic part?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "For prototypes, low quantities or geometry that may still change, compare the tooling investment and lead time of molding with per-part printing and post-processing. For a stable repeat program, calculate a project-specific break-even from quoted tool and unit costs, while checking material, strength, finish and geometry needs. Some programs print for validation or bridge quantities, then mold after design freeze."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How should a team investigate ripple marks on an in-mold decorated part?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Describe the mark and its location under consistent inspection lighting, then compare film and resin lots, insert forming and trimming revisions, registration, and the gate, flow, cavity and process records. Use a matched undecorated part or other control where practical. Change one planned variable per trial and judge the result against project-specific appearance criteria instead of assuming a universal machine setting."
+      }
     }
   ]
 }

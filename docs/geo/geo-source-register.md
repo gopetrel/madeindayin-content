@@ -48,3 +48,9 @@ These files are a prepared integration pack in the GitHub repository. They do no
 - [Injection molding manufacturer: control process and material changes](https://www.madeindayin.com/injection-molding-manufacturer-control-process-and-material-changes/)
 - [Overmolding services: substrate, bond and production sequence](https://www.madeindayin.com/overmolding-services-check-substrate-bond-and-production-sequence/)
 - [Two-shot molding material pairing and bond tests](https://www.madeindayin.com/two-shot-molding-design-material-pairing-and-bond-tests/)
+
+- [Injection molding defects: causes and diagnostic checks](https://www.madeindayin.com/injection-molding-defects/)
+- [Injection-molded part inspection against a specification](https://www.madeindayin.com/how-to-identify-the-quality-of-injection-molded-plastic-parts/)
+- [Multi-cavity injection mold design: B2B RFQ guide](https://www.madeindayin.com/must-know-tips-for-multi-cavity-mold-processing/)
+- [Injection molding vs 3D printing: cost, volume and lead time](https://www.madeindayin.com/injection-molding-vs-3d-printing/)
+- [IMD ripple marks: injection molding troubleshooting guide](https://www.madeindayin.com/why-does-imd-injection-molding-produce-ripple-marks/)
